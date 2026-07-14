@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../02-To-Do-List"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Day one weather app"
+	}
+}
